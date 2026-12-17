@@ -1,0 +1,15 @@
+{
+  "category": "General",
+  "changelog": "Initial release.",
+  "description": "Shows Chromecast streams in the dashboard, also when the app that started them is closed.",
+  "guid": "da75b5a4-a6ff-4abe-a312-ca987c02b3bf",
+  "name": "Chromecast Sessions",
+  "overview": "See Chromecast streams in the dashboard.",
+  "owner": "Glitchtit",
+  "targetAbi": "12.2.0",
+  "timestamp": "2026-12-17T00:00:00.0000000Z",
+  "version": "1.0.0.0",
+  "status": "Active",
+  "autoUpdate": false,
+  "assemblies": ["Jellyfin.Plugin.ChromecastSessions.dll"]
+}
